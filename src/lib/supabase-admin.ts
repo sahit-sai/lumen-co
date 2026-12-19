@@ -7,8 +7,8 @@ import type { Database } from "@/integrations/supabase/types";
 import { isAuthorizedEmail, getRoleForEmail, type UserRole } from "./rbac";
 import { verifyTokenOnBackend } from "./auth-server";
 
-const SUPABASE_URL = "https://ufgucizbwhsoctkvexvw.supabase.co";
-const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_1KvW2POsLGSC-Q2I-9_v2A__C_E_iuj";
+const SUPABASE_URL = "https://loevdmqmehrvyibnnyic.supabase.co";
+const SUPABASE_PUBLISHABLE_KEY = "sb_publishable_c0_RDl9X9UDRgo-3azm69w_Mi5Gi9J4";
 
 function isOpaqueKey(value: string): boolean {
   return value.startsWith("sb_publishable_") || value.startsWith("sb_secret_");
