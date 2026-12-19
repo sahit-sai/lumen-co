@@ -1,0 +1,31 @@
+# robots.txt for https://www.lumenandco.com
+
+User-agent: *
+Allow: /
+Disallow: /sahit
+Disallow: /delivery
+Disallow: /client
+Disallow: /portal/
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+Sitemap: https://www.lumenandco.com/sitemap.xml
