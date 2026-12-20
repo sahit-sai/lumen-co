@@ -5,6 +5,7 @@ import { Footer, Eyebrow } from "@/app/components/HomeSections";
 import LeadFormDialog, { openLeadForm } from "@/app/components/LeadForm";
 import { buildSeoMeta, SITE_URL } from "@/lib/seo";
 import { BLOG_POSTS, type BlogPost } from "@/lib/blog-posts";
+import { renderMarkdown } from "@/lib/markdown";
 
 export const Route = createFileRoute("/blog/$slug")({
   head: ({ params }) => {
@@ -23,14 +24,16 @@ export const Route = createFileRoute("/blog/$slug")({
       "headline": post.title,
       "description": post.metaDescription,
       "datePublished": post.publishDate,
-      "dateModified": post.publishDate,
+      "dateModified": post.updatedDate || post.publishDate,
       "author": {
         "@type": "Person",
         "name": post.author,
+        "@id": `${SITE_URL}/about/#founder`,
         "url": `${SITE_URL}/about/`,
       },
       "publisher": {
         "@type": "Organization",
+        "@id": `${SITE_URL}/#org`,
         "name": "Lumen & Co",
         "url": `${SITE_URL}/`,
         "logo": {
@@ -42,7 +45,7 @@ export const Route = createFileRoute("/blog/$slug")({
         "@type": "WebPage",
         "@id": `${SITE_URL}/blog/${post.slug}/`,
       },
-      "articleSection": post.market === "US" ? "Med Spa Marketing" : "Digital Agency Pricing & Growth",
+      "articleSection": post.section ?? (post.market === "US" ? "Med Spa Marketing" : "Digital Agency Pricing & Growth"),
       "keywords": post.primaryKeyword,
     };
 
@@ -59,6 +62,7 @@ export const Route = createFileRoute("/blog/$slug")({
         { name: "Blog", item: "/blog/" },
         { name: post.title, item: `/blog/${post.slug}/` },
       ],
+      faqs: post.faqs,
       customSchema: [articleSchema],
     });
   },
@@ -143,17 +147,26 @@ function BlogPostComponent() {
         <main className="px-4 pb-16">
           <div className="bg-white rounded-3xl p-6 sm:p-10 border border-neutral-200 shadow-sm prose prose-neutral max-w-none text-neutral-700 leading-relaxed">
             <div
-              className="space-y-6 text-sm sm:text-base"
+              className="space-y-4 text-sm sm:text-base"
               dangerouslySetInnerHTML={{
-                __html: post.content
-                  .replace(/## (.*)/g, '<h2 class="text-2xl sm:text-3xl font-semibold text-neutral-900 tracking-tight mt-8 mb-4">$1</h2>')
-                  .replace(/### (.*)/g, '<h3 class="text-xl font-semibold text-neutral-900 tracking-tight mt-6 mb-3">$1</h3>')
-                  .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
-                  .replace(/\*(.*?)\*/g, '<em>$1</em>')
-                  .replace(/\[(.*?)\]\((.*?)\)/g, '<a href="$2" class="text-[#ef4d23] font-medium underline underline-offset-2 hover:opacity-80">$1</a>')
-                  .replace(/---/g, '<hr class="my-6 border-neutral-200" />'),
+                __html: renderMarkdown(post.content),
               }}
             />
+            {post.faqs && post.faqs.length > 0 && (
+              <section className="mt-10">
+                <h2 className="text-2xl sm:text-3xl font-semibold text-neutral-900 tracking-tight mb-4">
+                  Frequently asked questions
+                </h2>
+                <div className="space-y-5">
+                  {post.faqs.map((f) => (
+                    <div key={f.question}>
+                      <h3 className="text-lg font-semibold text-neutral-900">{f.question}</h3>
+                      <p className="mt-1 text-sm sm:text-base">{f.answer}</p>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
           </div>
 
           {/* Related Service Box */}
