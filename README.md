@@ -2,7 +2,7 @@
 
 > **India's Creative, AI-Powered Digital Marketing Agency**  
 > Serving fast-growing brands in India and the United States (Specialized US Med Spa & Aesthetics growth).  
-> **Brand Color:** `#EF4D23` • **Website:** [https://www.lumenandco.com](https://www.lumenandco.com)
+> **Brand Color:** `#EF4D23` • **Website:** [https://www.lumenandco.in](https://www.lumenandco.in)
 
 ---
 

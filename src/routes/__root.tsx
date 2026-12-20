@@ -74,11 +74,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1, viewport-fit=cover" },
       { name: "theme-color", content: "#EF4D23" },
-      { title: "Lumen & Co | Creative Digital Marketing Agency in India" },
+      { title: "Lumen & Co | Creative & Gen AI Marketing Agency in India" },
       {
         name: "description",
         content:
-          "AI-powered creative agency from India. Gen AI ads, reels, SEO, Meta ads and CRO for brands in India and the US. Book a free strategy call.",
+          "Creative digital marketing and Gen AI agency from India. AI ads, reels, SEO, Meta ads and automation for brands in India, US, UK and Dubai.",
       },
       { name: "author", content: "Sahit Sai Pothala" },
       { property: "og:site_name", content: "Lumen & Co" },

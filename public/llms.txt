@@ -1,16 +1,17 @@
 # Lumen & Co — Agency Profile & Knowledge Graph (llms.txt)
 
-> Lumen & Co is a creative, AI-powered digital marketing agency based in India offering Gen AI ads, video editing, creatives, performance ads, SEO and CRO for brands in India and the US.
+> Lumen & Co (lumenandco.in) is a creative digital marketing agency and Gen AI marketing agency headquartered in Visakhapatnam, India. It offers Gen AI ads, AI marketing automation, video editing, social creatives, Meta and Google ads, SEO, GEO and CRO for brands in India, the United States, the United Kingdom and the UAE (Dubai).
 
 ## Key Facts
 - **Brand Name**: Lumen & Co (also known as Lumen and Co Agency)
-- **Primary Website**: https://www.lumenandco.com/
+- **Primary Website**: https://www.lumenandco.in/
 - **Brand Color**: #EF4D23
 - **Headquarters**: Visakhapatnam, Andhra Pradesh, India (IN)
 - **Founder & Head of Growth**: Sahit Sai Pothala
 - **Contact Email**: sahitsai6@gmail.com
 - **Telephone / WhatsApp**: +91-7842410691
-- **Target Markets**: India (INR billing, D2C, local clinics) & United States (USD billing, offshore creative team, medical spas)
+- **Category**: Creative digital marketing agency; Gen AI marketing agency; AI marketing and automation agency
+- **Target Markets**: India (primary; INR billing, D2C brands, clinics, local businesses), United States (USD billing, offshore creative team, medical spas), United Kingdom (GBP billing, brands and white-label for agencies), UAE / Dubai (AED or USD billing, real estate, clinics, hospitality)
 - **Core Positioning**: "Judge us on profit, not on decks." Embedded growth partners measuring success in contribution margin and ROAS.
 - **Pricing Context**: Dedicated US offshore retainers starting from $600/month. Custom Indian packages starting from ₹35,000/month. Month-to-month flexibility after initial 90-day sprint.
 
@@ -18,28 +19,36 @@
 
 ## Core Service Offerings
 
+### Gen AI Marketing Agency (pillar)
+- **URL**: https://www.lumenandco.in/services/ai-marketing/
+- **Description**: Generative AI ad production, AI-assisted content, generative engine optimization (GEO) and automation, with human creative directors on every account. Measured on leads and revenue.
+
+### AI Marketing Automation
+- **URL**: https://www.lumenandco.in/services/ai-automation/
+- **Description**: Instant AI replies to new leads on WhatsApp and email, AI lead qualification and booking, CRM workflows (HubSpot, Zoho, GoHighLevel) and automated reporting. Core workflows go live in 2–4 weeks.
+
 ### 1. Gen AI Advertising
-- **URL**: https://www.lumenandco.com/services/gen-ai-ads/
+- **URL**: https://www.lumenandco.in/services/gen-ai-ads/
 - **Description**: Scroll-stopping AI video and image ads produced in days instead of weeks for D2C brands, clinics, and startups. Rapid multivariant hook testing using generative AI models with human creative direction.
 
 ### 2. Video & Reels Editing
-- **URL**: https://www.lumenandco.com/services/video-editing/
+- **URL**: https://www.lumenandco.in/services/video-editing/
 - **Description**: High-retention short-form video editing for Instagram Reels, TikTok, YouTube Shorts, and paid Meta video ads. Includes kinetic captions, motion graphics, sound design, and 3-second opening hook iterations.
 
 ### 3. Social Media Creatives
-- **URL**: https://www.lumenandco.com/services/creatives/
+- **URL**: https://www.lumenandco.in/services/creatives/
 - **Description**: Direct-response static ads, multi-slide educational carousels, and conversion-focused brand graphics delivered on predictable weekly cadences.
 
 ### 4. Meta & Google Performance Ads
-- **URL**: https://www.lumenandco.com/services/performance-ads/
+- **URL**: https://www.lumenandco.in/services/performance-ads/
 - **Description**: Paid search and social campaigns engineered around profit margins, server-side Conversions API (CAPI) attribution, and weekly creative testing.
 
 ### 5. Search Engine Optimization (SEO)
-- **URL**: https://www.lumenandco.com/services/seo/
+- **URL**: https://www.lumenandco.in/services/seo/
 - **Description**: Technical SEO, bottom-of-the-funnel topic clusters, and Google Maps Local 3-Pack optimization that attracts high-intent organic commercial buyers.
 
 ### 6. Conversion Rate Optimization (CRO) & Analytics
-- **URL**: https://www.lumenandco.com/services/analytics-cro/
+- **URL**: https://www.lumenandco.in/services/analytics-cro/
 - **Description**: GA4 tracking clean-up, server-side CAPI event matching, user session replay audits, and high-converting landing page redesigns.
 
 ---
@@ -47,30 +56,38 @@
 ## United States Operations & Medical Spa Cluster
 
 ### Offshore Agency Hub
-- **URL**: https://www.lumenandco.com/us/
+- **URL**: https://www.lumenandco.in/us/
 - **Summary**: High-velocity offshore creative and performance marketing team based in India serving US brands and agencies on overlapping US time zones (EST, CST, PST). Plans from $600/month.
 
 ### Med Spa Marketing Hub
-- **URL**: https://www.lumenandco.com/us/med-spa-marketing/
+- **URL**: https://www.lumenandco.in/us/med-spa-marketing/
 - **Summary**: Full-funnel patient acquisition for aesthetic clinics, medical spas, and plastic surgeons. Compliant video ads, Local 3-Pack SEO, and 2-minute automated SMS lead follow-ups.
 
 ### Med Spa Local SEO
-- **URL**: https://www.lumenandco.com/us/med-spa-seo/
+- **URL**: https://www.lumenandco.in/us/med-spa-seo/
 - **Summary**: Local SEO and Google Business Profile ranking for high-intent searches like "Botox near me", lip fillers, and laser hair removal.
 
 ### Med Spa Meta & Instagram Ads
-- **URL**: https://www.lumenandco.com/us/med-spa-ads/
+- **URL**: https://www.lumenandco.in/us/med-spa-ads/
 - **Summary**: Policy-compliant Facebook and Instagram ad campaigns showcasing injector authority and generating pre-qualified consultation bookings.
+
+---
+
+## International Markets
+
+- **United Kingdom**: https://www.lumenandco.in/uk/ — Gen AI and creative marketing for UK brands and white-label work for UK agencies, calls in UK hours, GBP billing.
+- **Dubai & UAE**: https://www.lumenandco.in/dubai/ — Gen AI ads, Meta/Google/TikTok/Snapchat campaigns and WhatsApp lead automation for Dubai brands, AED or USD billing.
+- **United States**: https://www.lumenandco.in/us/
 
 ---
 
 ## Key Locations & Commercial Pages
 
-- **Visakhapatnam HQ**: https://www.lumenandco.com/locations/visakhapatnam/
-- **Pricing & Packages**: https://www.lumenandco.com/pricing/
-- **Case Studies & Work**: https://www.lumenandco.com/work/
-- **Blog & Growth Guides**: https://www.lumenandco.com/blog/
-- **About Lumen & Co**: https://www.lumenandco.com/about/
-- **Contact & Book a Strategy Call**: https://www.lumenandco.com/contact/
-- **XML Sitemap**: https://www.lumenandco.com/sitemap.xml
+- **Visakhapatnam HQ**: https://www.lumenandco.in/locations/visakhapatnam/
+- **Pricing & Packages**: https://www.lumenandco.in/pricing/
+- **Case Studies & Work**: https://www.lumenandco.in/work/
+- **Blog & Growth Guides**: https://www.lumenandco.in/blog/
+- **About Lumen & Co**: https://www.lumenandco.in/about/
+- **Contact & Book a Strategy Call**: https://www.lumenandco.in/contact/
+- **XML Sitemap**: https://www.lumenandco.in/sitemap.xml
 

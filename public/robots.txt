@@ -1,4 +1,4 @@
-# robots.txt for https://www.lumenandco.com
+# robots.txt for https://www.lumenandco.in
 
 User-agent: *
 Allow: /
@@ -7,25 +7,47 @@ Disallow: /delivery
 Disallow: /client
 Disallow: /portal/
 
+# Search engines
 User-agent: Googlebot
 Allow: /
+Disallow: /sahit
+Disallow: /delivery
+Disallow: /client
+Disallow: /portal/
 
 User-agent: Bingbot
 Allow: /
+Disallow: /sahit
+Disallow: /delivery
+Disallow: /client
+Disallow: /portal/
 
+# AI search and assistants (we want to be found and cited)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
 User-agent: GPTBot
-Allow: /
-
 User-agent: PerplexityBot
-Allow: /
-
+User-agent: Perplexity-User
 User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: DuckAssistBot
+User-agent: meta-externalagent
+User-agent: Amazonbot
+User-agent: CCBot
 Allow: /
+Disallow: /sahit
+Disallow: /delivery
+Disallow: /client
+Disallow: /portal/
 
+# Social previews
 User-agent: Twitterbot
-Allow: /
-
 User-agent: facebookexternalhit
+User-agent: LinkedInBot
 Allow: /
 
-Sitemap: https://www.lumenandco.com/sitemap.xml
+Sitemap: https://www.lumenandco.in/sitemap.xml

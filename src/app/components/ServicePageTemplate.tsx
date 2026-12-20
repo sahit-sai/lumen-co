@@ -324,17 +324,13 @@ export default function ServicePageTemplate(props: ServicePageProps) {
             </p>
           </div>
 
-          {/* Testimonial Placeholder Block clearly marked per spec */}
-          <div className="p-5 rounded-2xl bg-neutral-50 border border-dashed border-neutral-300 text-neutral-600 text-xs sm:text-sm">
-            <div className="font-semibold text-neutral-800 mb-1">
-              Client Proof &amp; Case Study Note (TODO):
-            </div>
-            <p className="text-neutral-500 leading-relaxed">
-              Real project metrics and verified video reels are available in our{" "}
+          <div className="p-5 rounded-2xl bg-neutral-50 border border-neutral-200 text-neutral-600 text-xs sm:text-sm">
+            <p className="text-neutral-600 leading-relaxed">
+              See real client results, ad creatives and reels in our{" "}
               <Link to="/work/" className="text-[#ef4d23] font-medium underline">
-                Work section
+                case studies
               </Link>
-              . Verified client testimonial video hooks and logos will be updated upon quarterly partner sign-off.
+              .
             </p>
           </div>
         </section>

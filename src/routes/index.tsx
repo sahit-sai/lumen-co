@@ -1,16 +1,20 @@
 import { createFileRoute } from "@tanstack/react-router";
 import App from "@/app/App";
-import { buildSeoMeta, ORGANIZATION_SCHEMA } from "@/lib/seo";
+import { buildSeoMeta, ORGANIZATION_SCHEMA, WEBSITE_SCHEMA } from "@/lib/seo";
 
 export const Route = createFileRoute("/")({
   head: () =>
     buildSeoMeta({
-      title: "Lumen & Co | Creative Digital Marketing Agency in India",
+      title: "Lumen & Co | Creative & Gen AI Marketing Agency in India",
       description:
-        "AI-powered creative agency from India. Gen AI ads, reels, SEO, Meta ads and CRO for brands in India and the US. Book a free strategy call.",
+        "Creative digital marketing and Gen AI agency from India. AI ads, reels, SEO, Meta ads and automation for brands in India, US, UK and Dubai.",
       canonicalPath: "/",
+      marketAlternates: true,
       keywords: [
         "creative digital marketing agency in India",
+        "Gen AI marketing agency India",
+        "AI automation agency India",
+        "best creative agency in India",
         "AI marketing agency India",
         "Gen AI ad agency India",
         "video editing agency India",
@@ -19,7 +23,7 @@ export const Route = createFileRoute("/")({
         "CRO agency India",
         "digital marketing agency Visakhapatnam",
       ],
-      customSchema: [ORGANIZATION_SCHEMA],
+      customSchema: [ORGANIZATION_SCHEMA, WEBSITE_SCHEMA],
       faqs: [
         {
           question: "How much does Lumen & Co charge?",
@@ -29,17 +33,22 @@ export const Route = createFileRoute("/")({
         {
           question: "Do you work with clients outside India?",
           answer:
-            "Yes. We are fully online and work with US businesses, including med spas, on US-hours calls.",
+            "Yes. We work fully online with brands in the United States, the United Kingdom and the UAE (Dubai), on calls in their working hours, alongside our clients across India.",
         },
         {
           question: "What services does Lumen & Co provide?",
           answer:
-            "We provide Generative AI ads, video editing & reels, high-converting social creatives, Meta & Google performance advertising, SEO, and CRO for brands in India and the United States.",
+            "We provide Gen AI ads, AI marketing automation, video editing and reels, social creatives, Meta and Google ads, SEO and GEO (getting cited by AI assistants), and CRO for brands in India, the US, the UK and the UAE.",
         },
         {
           question: "Where is Lumen & Co based?",
           answer:
-            "Lumen & Co is based in Visakhapatnam, Andhra Pradesh, India, serving national Indian brands and international clients across the US.",
+            "Lumen & Co is based in Visakhapatnam, Andhra Pradesh, India, serving brands across India and international clients in the US, UK and Dubai.",
+        },
+        {
+          question: "What is a Gen AI marketing agency?",
+          answer:
+            "A Gen AI marketing agency uses generative AI models to make ads, videos and content faster, with human creative directors setting strategy and checking quality. Lumen & Co uses Gen AI to produce and test many ad variations in days, then scales the ones that lower cost per lead.",
         },
       ],
     }),

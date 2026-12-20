@@ -3,7 +3,7 @@ import { CheckCircle2, ChevronRight, Award, Sparkles, HeartHandshake, ArrowUpRig
 import Navbar from "@/app/components/Navbar";
 import { Footer, Eyebrow } from "@/app/components/HomeSections";
 import LeadFormDialog, { openLeadForm } from "@/app/components/LeadForm";
-import { buildSeoMeta } from "@/lib/seo";
+import { buildSeoMeta, ORGANIZATION_SCHEMA, SITE_URL } from "@/lib/seo";
 
 export const Route = createFileRoute("/about")({
   head: () =>
@@ -22,6 +22,29 @@ export const Route = createFileRoute("/about")({
       breadcrumbs: [
         { name: "Home", item: "/" },
         { name: "About", item: "/about/" },
+      ],
+      customSchema: [
+        ORGANIZATION_SCHEMA,
+        {
+          "@context": "https://schema.org",
+          "@type": "AboutPage",
+          "url": `${SITE_URL}/about/`,
+          "mainEntity": { "@id": `${SITE_URL}/#org` },
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "Person",
+          "@id": `${SITE_URL}/about/#founder`,
+          "name": "Sahit Sai Pothala",
+          "jobTitle": "Founder & Head of Growth",
+          "worksFor": { "@id": `${SITE_URL}/#org` },
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Visakhapatnam",
+            "addressCountry": "IN",
+          },
+          "knowsAbout": ["Generative AI marketing", "Performance marketing", "SEO", "Video editing"],
+        },
       ],
     }),
   component: AboutPage,

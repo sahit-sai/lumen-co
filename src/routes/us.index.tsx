@@ -9,6 +9,9 @@ export const Route = createFileRoute("/us/")({
       description:
         "US-quality creative and marketing at a smarter cost. Dedicated team, US-hours calls, plans from $600/month.",
       canonicalPath: "/us/",
+      locale: "en_US",
+      marketAlternates: true,
+      areaServed: ["US"],
       keywords: [
         "offshore digital marketing agency India",
         "outsource marketing to India",

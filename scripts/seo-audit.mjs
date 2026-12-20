@@ -12,6 +12,10 @@ const ROUTES = [
   { path: "/us/med-spa-marketing/", titleMax: 60, descMax: 155, expectedH1: "Med Spa Marketing That Fills Your Calendar" },
   { path: "/us/med-spa-seo/", titleMax: 60, descMax: 155, expectedH1: "Med Spa SEO That Gets You Found Locally" },
   { path: "/us/med-spa-ads/", titleMax: 60, descMax: 155, expectedH1: "Meta Ads That Book More Consultations" },
+  { path: "/uk/", titleMax: 60, descMax: 155, expectedH1: "Creative & Gen AI Marketing Agency for UK Brands" },
+  { path: "/dubai/", titleMax: 60, descMax: 155, expectedH1: "Gen AI & Creative Marketing Agency for Dubai and the UAE" },
+  { path: "/services/ai-marketing/", titleMax: 60, descMax: 155, expectedH1: "The Gen AI Marketing Agency for Brands That Want Results" },
+  { path: "/services/ai-automation/", titleMax: 60, descMax: 155, expectedH1: "AI Marketing Automation That Stops Leads Going Cold" },
   { path: "/locations/visakhapatnam/", titleMax: 60, descMax: 155, expectedH1: "Digital Marketing Agency in Visakhapatnam" },
   { path: "/pricing/", titleMax: 60, descMax: 155, expectedH1: "Simple Plans. Real Results." },
   { path: "/work/", titleMax: 60, descMax: 155 },
@@ -64,7 +68,7 @@ async function runAudit() {
     totalChecks++;
     const canonicalMatch = html.match(/<link rel="canonical" href="(.*?)"/);
     const canonical = canonicalMatch ? canonicalMatch[1] : "";
-    const canonicalOk = canonical === `https://www.lumenandco.com${r.path}`;
+    const canonicalOk = canonical === `https://www.lumenandco.in${r.path}`;
     if (canonicalOk) passedCount++;
 
     // 5. JSON-LD Schema
