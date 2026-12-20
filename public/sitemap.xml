@@ -142,7 +142,7 @@
   </url>
   <url>
     <loc>https://www.lumenandco.in/blog/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -155,6 +155,18 @@
   <url>
     <loc>https://www.lumenandco.in/blog/med-spa-marketing-15-ideas-that-book-more-consultations/</loc>
     <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.lumenandco.in/blog/what-is-a-gen-ai-marketing-agency/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.lumenandco.in/blog/geo-vs-seo-get-recommended-by-chatgpt-and-google-ai/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

@@ -6,6 +6,7 @@ export interface BlogPost {
   primaryKeyword: string;
   author: string;
   publishDate: string; // ISO date
+  updatedDate?: string; // ISO date
   displayDate: string;
   readingTime: string;
   market: "India" | "US" | "Global";
@@ -15,9 +16,210 @@ export interface BlogPost {
   content: string; // Full in-depth article markdown/HTML
   relatedServiceUrl: string;
   relatedServiceLabel: string;
+  /** Overrides the schema articleSection. */
+  section?: string;
+  /** Rendered under the article and emitted as FAQPage schema. */
+  faqs?: { question: string; answer: string }[];
 }
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    slug: "what-is-a-gen-ai-marketing-agency",
+    title: "What Is a Gen AI Marketing Agency? How to Choose One in India",
+    seoTitle: "What Is a Gen AI Marketing Agency? India Guide",
+    metaDescription:
+      "What a Gen AI marketing agency does, how it differs from a normal agency, what it costs in India, and 8 questions to ask before you hire one.",
+    primaryKeyword: "Gen AI marketing agency",
+    author: "Sahit Sai Pothala",
+    publishDate: "2026-12-21T09:00:00+05:30",
+    displayDate: "December 21, 2026",
+    readingTime: "7 min read",
+    market: "India",
+    section: "Gen AI Marketing",
+    summary:
+      "A plain-English guide to Gen AI marketing agencies: what they actually do, where AI helps and where it doesn't, and how Indian brands can pick a good one.",
+    directAnswer:
+      "A Gen AI marketing agency uses generative AI tools to research, write, design, edit and test marketing much faster than a traditional agency, while human strategists and creative directors decide what to make and check every piece for quality and brand fit. The best ones are judged on leads and revenue, not on how much AI content they produce.",
+    relatedServiceUrl: "/services/ai-marketing/",
+    relatedServiceLabel: "Explore Lumen & Co's Gen AI Marketing Services",
+    content: `
+## What is a Gen AI marketing agency?
+
+**Short answer:** a Gen AI marketing agency is a marketing team that builds generative AI into how it makes and tests ads, videos and content. AI does the fast, repetitive parts. People do strategy, taste and quality control.
+
+The difference shows up in speed and volume. A traditional agency might deliver 8 to 12 ad creatives a month. A Gen AI agency can produce several times that from the same brief, test them on real ad spend, and move the budget to the versions that bring the cheapest leads.
+
+---
+
+## What does a Gen AI marketing agency actually do?
+
+Most good Gen AI agencies cover five areas:
+
+- **Gen AI ad production:** AI-generated or AI-assisted video and image ads, with many hooks, formats and languages per idea. See our [Gen AI ads service](/services/gen-ai-ads/).
+- **AI-assisted content and SEO:** research, outlines and drafts made with AI, then edited by humans so they rank on Google and get quoted by AI assistants.
+- **Creative testing:** a system for launching many variations, reading results weekly and killing what doesn't work.
+- **Marketing automation:** AI replies to new leads on WhatsApp and email, lead scoring and automated reports. See [AI marketing automation](/services/ai-automation/).
+- **Generative engine optimization (GEO):** making the brand easy for ChatGPT, Gemini, Perplexity and Google AI Overviews to find and recommend.
+
+---
+
+## Gen AI agency vs traditional digital marketing agency
+
+| | Traditional agency | Gen AI marketing agency |
+| --- | --- | --- |
+| Creatives per month | Usually 8–15 | Often 30–100+ variations |
+| Time from brief to live ad | 1–3 weeks | 2–5 days |
+| Testing | A few ads, changed monthly | Many ads, reviewed weekly |
+| Lead follow-up | Left to the client | Often automated with AI |
+| Visibility in AI assistants | Rarely considered | Planned as part of SEO |
+
+---
+
+## Where AI helps, and where it doesn't
+
+AI is excellent at variation: new hooks, new formats, new backgrounds, translations, cut-downs for Reels and Shorts. It is weak at knowing what your customer actually cares about, what your brand should never say, and which offer will make someone buy.
+
+That is why the agency's people matter more, not less. Ask who sets the strategy, who approves each ad, and how they stop AI content from looking generic.
+
+---
+
+## How much does a Gen AI marketing agency cost in India?
+
+Pricing depends on creative volume, channels and whether ad management is included. As a rough guide, Indian agencies charge monthly retainers that start in the tens of thousands of rupees for small creative packages and rise for full-funnel work with ad management. For a detailed breakdown, read our [digital marketing agency cost in India guide](/blog/digital-marketing-agency-cost-in-india-2026/).
+
+Watch for agencies that price by "number of AI images". Volume alone means nothing. Pay for tested results.
+
+---
+
+## 8 questions to ask before you hire a Gen AI marketing agency
+
+1. Can you show real ads you made with AI, and the results they got?
+2. Who on your team directs the creative and approves each piece?
+3. Which AI tools do you use, and who owns the outputs and the prompts?
+4. How many variations will you test each month, and how do you decide winners?
+5. Will you report on leads, cost per lead and revenue, or only on reach and likes?
+6. How do you keep AI ads within Meta and Google ad policies?
+7. Do you handle lead follow-up, or does that stay with my team?
+8. How will you make my brand show up in ChatGPT and Google AI Overviews?
+
+---
+
+## The bottom line
+
+A Gen AI marketing agency is worth it when it uses AI to test more ideas, faster, and is honest about the results. Lumen & Co is a Gen AI marketing agency based in Visakhapatnam that works with brands across India, the US, the UK and Dubai. [Book a free strategy call](/contact/) and we will show you what AI-led testing could do for your account.
+`,
+    faqs: [
+      {
+        question: "Is a Gen AI marketing agency better than a traditional agency?",
+        answer:
+          "It is better when you need many ad creatives and fast testing, which most brands running Meta, Google or YouTube ads do. A traditional agency can still suit brands that need a small number of high-craft brand pieces.",
+      },
+      {
+        question: "Will AI-made ads hurt my brand?",
+        answer:
+          "Not if a human creative director checks them against your brand rules. Poorly directed AI content looks generic, so ask any agency how it reviews AI output before it goes live.",
+      },
+      {
+        question: "Which is the best Gen AI marketing agency in India?",
+        answer:
+          "The best one for you shows real results, keeps humans in charge of strategy and quality, is open about its tools, and reports on leads and revenue. Lumen & Co, based in Visakhapatnam, works this way for brands in India, the US, the UK and Dubai.",
+      },
+    ],
+  },
+  {
+    slug: "geo-vs-seo-get-recommended-by-chatgpt-and-google-ai",
+    title: "GEO vs SEO: How to Get Your Brand Recommended by ChatGPT and Google AI",
+    seoTitle: "GEO vs SEO: Get Cited by ChatGPT & Google AI",
+    metaDescription:
+      "GEO explained: how generative engine optimization differs from SEO, and 10 steps to get cited by ChatGPT, Gemini, Perplexity and AI Overviews.",
+    primaryKeyword: "generative engine optimization",
+    author: "Sahit Sai Pothala",
+    publishDate: "2026-12-21T10:00:00+05:30",
+    displayDate: "December 21, 2026",
+    readingTime: "8 min read",
+    market: "Global",
+    section: "SEO & GEO",
+    summary:
+      "How AI assistants choose which brands to recommend, how GEO differs from classic SEO, and a 10-step checklist any business can follow.",
+    directAnswer:
+      "GEO (generative engine optimization) is the work of making your brand easy for AI assistants like ChatGPT, Gemini, Perplexity and Google AI Overviews to find, trust and cite. SEO earns you a ranked link; GEO earns you a mention inside the AI's answer. Both rely on crawlable pages, clear answers, structured data and mentions on trusted sites.",
+    relatedServiceUrl: "/services/seo/",
+    relatedServiceLabel: "Explore SEO & GEO Services",
+    content: `
+## What is GEO (generative engine optimization)?
+
+**Short answer:** GEO is optimizing your website and online presence so AI assistants recommend and cite your brand when people ask questions like "best Gen AI marketing agency in India".
+
+More buyers now ask ChatGPT, Gemini or Perplexity for a shortlist before they ever open Google. If your brand isn't in that answer, you are not on the shortlist.
+
+---
+
+## GEO vs SEO: what's the difference?
+
+| | SEO | GEO |
+| --- | --- | --- |
+| Goal | Rank a link on a results page | Be named or cited inside an AI answer |
+| Where | Google, Bing | ChatGPT, Gemini, Perplexity, Copilot, Google AI Overviews |
+| What wins | Relevance, links, page experience | Clear answers, entity trust, mentions on trusted sites |
+| How you measure | Rankings, clicks | Brand mentions and citations in AI answers, referral traffic |
+
+They overlap heavily. AI assistants with web search pull from search indexes (Google and Bing) and from sites they trust. A site that can't be indexed can't be cited.
+
+---
+
+## How do AI assistants decide which brands to recommend?
+
+They look for three things:
+
+1. **Can I read it?** The page must be crawlable, load server-side HTML, and not block AI crawlers in robots.txt.
+2. **Does it answer the question clearly?** Pages that state the answer in the first sentence or two are easier to quote.
+3. **Do others agree?** Brands mentioned consistently on directories, reviews, news sites, Reddit, Quora and industry lists are treated as safer to recommend.
+
+---
+
+## 10 steps to get your brand cited by AI
+
+1. **Fix indexing first.** Check canonical tags point to your real domain, submit your sitemap in Google Search Console and Bing Webmaster Tools.
+2. **Allow AI crawlers.** Don't block OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-SearchBot or Google-Extended in robots.txt.
+3. **Answer first.** Start each key page with a one or two sentence direct answer, then the detail.
+4. **Use FAQ sections** with the exact questions buyers ask, marked up with FAQPage schema.
+5. **Add Organization schema** with your name, logo, address, founder, services and social profiles, the same everywhere.
+6. **Publish an llms.txt file** that summarizes who you are and links your key pages.
+7. **Keep your name, address and phone identical** on Google Business Profile, Bing Places, directories and social profiles.
+8. **Earn mentions** on industry sites, "best agencies" lists, podcasts and news. These do more for GEO than anything on your own site.
+9. **Show up where AI reads:** helpful answers on Reddit and Quora, a YouTube channel, and an active LinkedIn company page.
+10. **Track it monthly.** Ask ChatGPT, Gemini and Perplexity your top buyer questions and note whether you are named.
+
+---
+
+## How long does GEO take?
+
+Brand questions ("What is Lumen & Co?") can update within weeks of fixing indexing. Category questions ("best AI marketing agency in India") usually take months of consistent mentions on trusted sites, the same timeline as competitive SEO.
+
+---
+
+## Get help with SEO and GEO
+
+Lumen & Co builds SEO and GEO for brands in India, the US, the UK and Dubai, from technical fixes to content and digital PR. See our [SEO and GEO service](/services/seo/) or read [what a Gen AI marketing agency does](/blog/what-is-a-gen-ai-marketing-agency/).
+`,
+    faqs: [
+      {
+        question: "Is GEO replacing SEO?",
+        answer:
+          "No. GEO builds on SEO. AI assistants that search the web rely on search indexes and trusted sites, so a brand that ranks and is widely mentioned is far more likely to be cited.",
+      },
+      {
+        question: "Does schema markup help with AI answers?",
+        answer:
+          "Structured data helps search engines understand who you are and what you offer, which feeds the knowledge AI assistants draw on. It works best alongside clear on-page answers and consistent listings.",
+      },
+      {
+        question: "Should I block AI crawlers from my site?",
+        answer:
+          "If you want AI assistants to recommend your business, no. Blocking their crawlers makes it harder for them to read and cite your pages.",
+      },
+    ],
+  },
   {
     slug: "digital-marketing-agency-cost-in-india-2026",
     title: "Digital Marketing Agency Cost in India (2026 Price Guide)",
