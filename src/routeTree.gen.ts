@@ -19,15 +19,19 @@ import { Route as SahitRouteImport } from './routes/sahit'
 import { Route as WorkRouteImport } from './routes/work'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
+import { Route as DubaiIndexRouteImport } from './routes/dubai.index'
 import { Route as LocationsVisakhapatnamRouteImport } from './routes/locations.visakhapatnam'
 import { Route as PortalTokenRouteImport } from './routes/portal.$token'
 import { Route as SahitVideosRouteImport } from './routes/sahit_.videos'
+import { Route as ServicesAiAutomationRouteImport } from './routes/services.ai-automation'
+import { Route as ServicesAiMarketingRouteImport } from './routes/services.ai-marketing'
 import { Route as ServicesAnalyticsCroRouteImport } from './routes/services.analytics-cro'
 import { Route as ServicesCreativesRouteImport } from './routes/services.creatives'
 import { Route as ServicesGenAiAdsRouteImport } from './routes/services.gen-ai-ads'
 import { Route as ServicesPerformanceAdsRouteImport } from './routes/services.performance-ads'
 import { Route as ServicesSeoRouteImport } from './routes/services.seo'
 import { Route as ServicesVideoEditingRouteImport } from './routes/services.video-editing'
+import { Route as UkIndexRouteImport } from './routes/uk.index'
 import { Route as UsIndexRouteImport } from './routes/us.index'
 import { Route as UsMedSpaAdsRouteImport } from './routes/us.med-spa-ads'
 import { Route as UsMedSpaMarketingRouteImport } from './routes/us.med-spa-marketing'
@@ -83,6 +87,11 @@ const BlogSlugRoute = BlogSlugRouteImport.update({
   path: '/blog/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DubaiIndexRoute = DubaiIndexRouteImport.update({
+  id: '/dubai/',
+  path: '/dubai/',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LocationsVisakhapatnamRoute = LocationsVisakhapatnamRouteImport.update({
   id: '/locations/visakhapatnam',
   path: '/locations/visakhapatnam',
@@ -96,6 +105,16 @@ const PortalTokenRoute = PortalTokenRouteImport.update({
 const SahitVideosRoute = SahitVideosRouteImport.update({
   id: '/sahit_/videos',
   path: '/sahit/videos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesAiAutomationRoute = ServicesAiAutomationRouteImport.update({
+  id: '/services/ai-automation',
+  path: '/services/ai-automation',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesAiMarketingRoute = ServicesAiMarketingRouteImport.update({
+  id: '/services/ai-marketing',
+  path: '/services/ai-marketing',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ServicesAnalyticsCroRoute = ServicesAnalyticsCroRouteImport.update({
@@ -126,6 +145,11 @@ const ServicesSeoRoute = ServicesSeoRouteImport.update({
 const ServicesVideoEditingRoute = ServicesVideoEditingRouteImport.update({
   id: '/services/video-editing',
   path: '/services/video-editing',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const UkIndexRoute = UkIndexRouteImport.update({
+  id: '/uk/',
+  path: '/uk/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const UsIndexRoute = UsIndexRouteImport.update({
@@ -162,6 +186,8 @@ export interface FileRoutesByFullPath {
   '/locations/visakhapatnam': typeof LocationsVisakhapatnamRoute
   '/portal/$token': typeof PortalTokenRoute
   '/sahit/videos': typeof SahitVideosRoute
+  '/services/ai-automation': typeof ServicesAiAutomationRoute
+  '/services/ai-marketing': typeof ServicesAiMarketingRoute
   '/services/analytics-cro': typeof ServicesAnalyticsCroRoute
   '/services/creatives': typeof ServicesCreativesRoute
   '/services/gen-ai-ads': typeof ServicesGenAiAdsRoute
@@ -172,6 +198,8 @@ export interface FileRoutesByFullPath {
   '/us/med-spa-marketing': typeof UsMedSpaMarketingRoute
   '/us/med-spa-seo': typeof UsMedSpaSeoRoute
   '/blog/': typeof BlogIndexRoute
+  '/dubai/': typeof DubaiIndexRoute
+  '/uk/': typeof UkIndexRoute
   '/us/': typeof UsIndexRoute
 }
 export interface FileRoutesByTo {
@@ -187,6 +215,8 @@ export interface FileRoutesByTo {
   '/locations/visakhapatnam': typeof LocationsVisakhapatnamRoute
   '/portal/$token': typeof PortalTokenRoute
   '/sahit/videos': typeof SahitVideosRoute
+  '/services/ai-automation': typeof ServicesAiAutomationRoute
+  '/services/ai-marketing': typeof ServicesAiMarketingRoute
   '/services/analytics-cro': typeof ServicesAnalyticsCroRoute
   '/services/creatives': typeof ServicesCreativesRoute
   '/services/gen-ai-ads': typeof ServicesGenAiAdsRoute
@@ -197,6 +227,8 @@ export interface FileRoutesByTo {
   '/us/med-spa-marketing': typeof UsMedSpaMarketingRoute
   '/us/med-spa-seo': typeof UsMedSpaSeoRoute
   '/blog': typeof BlogIndexRoute
+  '/dubai': typeof DubaiIndexRoute
+  '/uk': typeof UkIndexRoute
   '/us': typeof UsIndexRoute
 }
 export interface FileRoutesById {
@@ -213,6 +245,8 @@ export interface FileRoutesById {
   '/locations/visakhapatnam': typeof LocationsVisakhapatnamRoute
   '/portal/$token': typeof PortalTokenRoute
   '/sahit_/videos': typeof SahitVideosRoute
+  '/services/ai-automation': typeof ServicesAiAutomationRoute
+  '/services/ai-marketing': typeof ServicesAiMarketingRoute
   '/services/analytics-cro': typeof ServicesAnalyticsCroRoute
   '/services/creatives': typeof ServicesCreativesRoute
   '/services/gen-ai-ads': typeof ServicesGenAiAdsRoute
@@ -223,6 +257,8 @@ export interface FileRoutesById {
   '/us/med-spa-marketing': typeof UsMedSpaMarketingRoute
   '/us/med-spa-seo': typeof UsMedSpaSeoRoute
   '/blog/': typeof BlogIndexRoute
+  '/dubai/': typeof DubaiIndexRoute
+  '/uk/': typeof UkIndexRoute
   '/us/': typeof UsIndexRoute
 }
 export interface FileRouteTypes {
@@ -240,6 +276,8 @@ export interface FileRouteTypes {
     | '/locations/visakhapatnam'
     | '/portal/$token'
     | '/sahit/videos'
+    | '/services/ai-automation'
+    | '/services/ai-marketing'
     | '/services/analytics-cro'
     | '/services/creatives'
     | '/services/gen-ai-ads'
@@ -250,6 +288,8 @@ export interface FileRouteTypes {
     | '/us/med-spa-marketing'
     | '/us/med-spa-seo'
     | '/blog/'
+    | '/dubai/'
+    | '/uk/'
     | '/us/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -265,6 +305,8 @@ export interface FileRouteTypes {
     | '/locations/visakhapatnam'
     | '/portal/$token'
     | '/sahit/videos'
+    | '/services/ai-automation'
+    | '/services/ai-marketing'
     | '/services/analytics-cro'
     | '/services/creatives'
     | '/services/gen-ai-ads'
@@ -275,6 +317,8 @@ export interface FileRouteTypes {
     | '/us/med-spa-marketing'
     | '/us/med-spa-seo'
     | '/blog'
+    | '/dubai'
+    | '/uk'
     | '/us'
   id:
     | '__root__'
@@ -290,6 +334,8 @@ export interface FileRouteTypes {
     | '/locations/visakhapatnam'
     | '/portal/$token'
     | '/sahit_/videos'
+    | '/services/ai-automation'
+    | '/services/ai-marketing'
     | '/services/analytics-cro'
     | '/services/creatives'
     | '/services/gen-ai-ads'
@@ -300,6 +346,8 @@ export interface FileRouteTypes {
     | '/us/med-spa-marketing'
     | '/us/med-spa-seo'
     | '/blog/'
+    | '/dubai/'
+    | '/uk/'
     | '/us/'
   fileRoutesById: FileRoutesById
 }
@@ -316,6 +364,8 @@ export interface RootRouteChildren {
   LocationsVisakhapatnamRoute: typeof LocationsVisakhapatnamRoute
   PortalTokenRoute: typeof PortalTokenRoute
   SahitVideosRoute: typeof SahitVideosRoute
+  ServicesAiAutomationRoute: typeof ServicesAiAutomationRoute
+  ServicesAiMarketingRoute: typeof ServicesAiMarketingRoute
   ServicesAnalyticsCroRoute: typeof ServicesAnalyticsCroRoute
   ServicesCreativesRoute: typeof ServicesCreativesRoute
   ServicesGenAiAdsRoute: typeof ServicesGenAiAdsRoute
@@ -326,6 +376,8 @@ export interface RootRouteChildren {
   UsMedSpaMarketingRoute: typeof UsMedSpaMarketingRoute
   UsMedSpaSeoRoute: typeof UsMedSpaSeoRoute
   BlogIndexRoute: typeof BlogIndexRoute
+  DubaiIndexRoute: typeof DubaiIndexRoute
+  UkIndexRoute: typeof UkIndexRoute
   UsIndexRoute: typeof UsIndexRoute
 }
 
@@ -401,6 +453,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BlogSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/dubai/': {
+      id: '/dubai/'
+      path: '/dubai'
+      fullPath: '/dubai/'
+      preLoaderRoute: typeof DubaiIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/locations/visakhapatnam': {
       id: '/locations/visakhapatnam'
       path: '/locations/visakhapatnam'
@@ -420,6 +479,20 @@ declare module '@tanstack/react-router' {
       path: '/sahit/videos'
       fullPath: '/sahit/videos'
       preLoaderRoute: typeof SahitVideosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/ai-automation': {
+      id: '/services/ai-automation'
+      path: '/services/ai-automation'
+      fullPath: '/services/ai-automation'
+      preLoaderRoute: typeof ServicesAiAutomationRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/ai-marketing': {
+      id: '/services/ai-marketing'
+      path: '/services/ai-marketing'
+      fullPath: '/services/ai-marketing'
+      preLoaderRoute: typeof ServicesAiMarketingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/services/analytics-cro': {
@@ -462,6 +535,13 @@ declare module '@tanstack/react-router' {
       path: '/services/video-editing'
       fullPath: '/services/video-editing'
       preLoaderRoute: typeof ServicesVideoEditingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/uk/': {
+      id: '/uk/'
+      path: '/uk'
+      fullPath: '/uk/'
+      preLoaderRoute: typeof UkIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/us/': {
@@ -508,6 +588,8 @@ const rootRouteChildren: RootRouteChildren = {
   LocationsVisakhapatnamRoute: LocationsVisakhapatnamRoute,
   PortalTokenRoute: PortalTokenRoute,
   SahitVideosRoute: SahitVideosRoute,
+  ServicesAiAutomationRoute: ServicesAiAutomationRoute,
+  ServicesAiMarketingRoute: ServicesAiMarketingRoute,
   ServicesAnalyticsCroRoute: ServicesAnalyticsCroRoute,
   ServicesCreativesRoute: ServicesCreativesRoute,
   ServicesGenAiAdsRoute: ServicesGenAiAdsRoute,
@@ -518,6 +600,8 @@ const rootRouteChildren: RootRouteChildren = {
   UsMedSpaMarketingRoute: UsMedSpaMarketingRoute,
   UsMedSpaSeoRoute: UsMedSpaSeoRoute,
   BlogIndexRoute: BlogIndexRoute,
+  DubaiIndexRoute: DubaiIndexRoute,
+  UkIndexRoute: UkIndexRoute,
   UsIndexRoute: UsIndexRoute,
 }
 export const routeTree = rootRouteImport

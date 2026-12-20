@@ -700,6 +700,8 @@ export function Footer() {
             Core Services
           </p>
           <ul className="mt-3 space-y-2 text-neutral-700" style={{ fontSize: 14 }}>
+            <li><Link to="/services/ai-marketing/" className="hover:text-black">Gen AI Marketing Agency</Link></li>
+            <li><Link to="/services/ai-automation/" className="hover:text-black">AI Marketing Automation</Link></li>
             <li><Link to="/services/gen-ai-ads/" className="hover:text-black">Gen AI Ads</Link></li>
             <li><Link to="/services/video-editing/" className="hover:text-black">Video &amp; Reels Editing</Link></li>
             <li><Link to="/services/creatives/" className="hover:text-black">Social Creatives</Link></li>
@@ -710,13 +712,15 @@ export function Footer() {
         </div>
         <div>
           <p className="text-neutral-500" style={{ fontSize: 12, letterSpacing: "0.12em", textTransform: "uppercase" }}>
-            US Hub &amp; Locations
+            Markets &amp; Locations
           </p>
           <ul className="mt-3 space-y-2 text-neutral-700" style={{ fontSize: 14 }}>
             <li><Link to="/us/" className="hover:text-black">US Offshore Agency</Link></li>
             <li><Link to="/us/med-spa-marketing/" className="hover:text-black">Med Spa Marketing</Link></li>
             <li><Link to="/us/med-spa-seo/" className="hover:text-black">Med Spa SEO</Link></li>
             <li><Link to="/us/med-spa-ads/" className="hover:text-black">Med Spa Meta Ads</Link></li>
+            <li><Link to="/uk/" className="hover:text-black">United Kingdom</Link></li>
+            <li><Link to="/dubai/" className="hover:text-black">Dubai &amp; UAE</Link></li>
             <li><Link to="/locations/visakhapatnam/" className="hover:text-black">Visakhapatnam HQ</Link></li>
             <li className="pt-2 text-xs text-neutral-500">
               Founder: Sahit Sai Pothala<br />
@@ -731,7 +735,7 @@ export function Footer() {
         style={{ fontSize: 13 }}
       >
         <span>© {new Date().getFullYear()} lumen&co</span>
-        <span>Placeholder contact details — send me the real ones anytime.</span>
+        <span>Creative &amp; Gen AI marketing agency · Visakhapatnam, India · Serving India, US, UK &amp; UAE</span>
       </div>
     </footer>
   );

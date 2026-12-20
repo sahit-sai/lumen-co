@@ -25,9 +25,35 @@ export interface SeoConfig {
     description: string;
   };
   customSchema?: Record<string, unknown>[];
+  /** Country codes for Service schema areaServed. Defaults to the agency's core markets. */
+  areaServed?: string[];
+  /** og:locale for the page, e.g. "en_IN", "en_US", "en_GB", "en_AE". Defaults to en_IN. */
+  locale?: string;
+  /** Adds hreflang alternates for the market hub pages (India, US, UK, UAE). */
+  marketAlternates?: boolean;
 }
 
-export const SITE_URL = "https://www.lumenandco.com";
+/** Primary markets served, used in schema areaServed. */
+export const MARKETS = ["IN", "US", "GB", "AE"];
+
+/**
+ * Market hub pages. Each is an English page written for one country, so they are
+ * linked to each other with hreflang so Google shows the right one per country.
+ */
+export const MARKET_HUBS: Array<{ hreflang: string; path: string }> = [
+  { hreflang: "en-IN", path: "/" },
+  { hreflang: "en-US", path: "/us/" },
+  { hreflang: "en-GB", path: "/uk/" },
+  { hreflang: "en-AE", path: "/dubai/" },
+  { hreflang: "x-default", path: "/" },
+];
+
+/**
+ * The live production domain. www.lumenandco.in is the domain attached to the Vercel
+ * project. lumenandco.com does not serve this site, so never point canonicals,
+ * the sitemap or schema there.
+ */
+export const SITE_URL = "https://www.lumenandco.in";
 export const BRAND_NAME = "Lumen & Co";
 export const BRAND_COLOR = "#EF4D23";
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/lumen-and-co-logo.png`;
@@ -64,7 +90,7 @@ export function buildSeoMeta(config: SeoConfig) {
     { property: "og:image", content: ogImageUrl },
     { property: "og:image:width", content: "1200" },
     { property: "og:image:height", content: "630" },
-    { property: "og:locale", content: "en_US" },
+    { property: "og:locale", content: config.locale || "en_IN" },
     { name: "twitter:card", content: "summary_large_image" },
     { name: "twitter:title", content: config.title },
     { name: "twitter:description", content: config.description },
@@ -82,9 +108,13 @@ export function buildSeoMeta(config: SeoConfig) {
     meta.push({ property: "article:author", content: config.author });
   }
 
-  const links = [
-    { rel: "canonical", href: canonicalUrl },
-  ];
+  const links: Array<Record<string, string>> = [{ rel: "canonical", href: canonicalUrl }];
+
+  if (config.marketAlternates) {
+    for (const hub of MARKET_HUBS) {
+      links.push({ rel: "alternate", hrefLang: hub.hreflang, href: `${SITE_URL}${hub.path}` });
+    }
+  }
 
   // Assemble JSON-LD schemas
   const scripts: Array<{ type: string; children: string }> = [];
@@ -99,7 +129,7 @@ export function buildSeoMeta(config: SeoConfig) {
         "serviceType": config.serviceSchema.serviceType,
         "name": config.serviceSchema.name,
         "provider": { "@id": `${SITE_URL}/#org` },
-        "areaServed": ["IN", "US"],
+        "areaServed": (config.areaServed || MARKETS).map((c) => ({ "@type": "Country", "name": c })),
         "url": canonicalUrl,
         "description": config.serviceSchema.description,
       }),
@@ -160,21 +190,28 @@ export function buildSeoMeta(config: SeoConfig) {
 }
 
 /**
- * Master Organization & ProfessionalService schema for Lumen & Co
+ * Master Organization & ProfessionalService schema for Lumen & Co.
+ * Search engines and AI assistants use this as the entity record for the brand,
+ * so keep it in step with the Google Business Profile and social profiles.
  */
 export const ORGANIZATION_SCHEMA = {
   "@context": "https://schema.org",
   "@type": ["Organization", "ProfessionalService"],
   "@id": `${SITE_URL}/#org`,
   "name": "Lumen & Co",
-  "alternateName": "Lumen and Co Agency",
+  "alternateName": ["Lumen and Co", "Lumen & Co Agency", "lumen&co"],
   "url": `${SITE_URL}/`,
   "logo": `${SITE_URL}/lumen-and-co-logo.png`,
   "image": `${SITE_URL}/lumen-and-co-logo.png`,
-  "description": "Creative, AI-powered digital marketing agency from India offering Gen AI ads, video editing, creatives, performance ads, SEO and CRO for brands in India and the US.",
+  "slogan": "Judge us on profit, not on decks.",
+  "description":
+    "Lumen & Co is a creative, Gen AI-powered digital marketing and AI automation agency headquartered in Visakhapatnam, India. It makes AI video ads, reels, social creatives, Meta and Google ads, SEO, GEO and marketing automation for brands in India, the United States, the United Kingdom and the UAE (Dubai).",
   "founder": {
     "@type": "Person",
-    "name": "Sahit Sai Pothala"
+    "@id": `${SITE_URL}/about/#founder`,
+    "name": "Sahit Sai Pothala",
+    "jobTitle": "Founder & Head of Growth",
+    "worksFor": { "@id": `${SITE_URL}/#org` },
   },
   "email": "sahitsai6@gmail.com",
   "telephone": "+91-7842410691",
@@ -182,23 +219,74 @@ export const ORGANIZATION_SCHEMA = {
     "@type": "PostalAddress",
     "addressLocality": "Visakhapatnam",
     "addressRegion": "Andhra Pradesh",
-    "addressCountry": "IN"
+    "addressCountry": "IN",
   },
-  "areaServed": ["IN", "US"],
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "telephone": "+91-7842410691",
+      "email": "sahitsai6@gmail.com",
+      "areaServed": MARKETS,
+      "availableLanguage": ["English", "Hindi", "Telugu"],
+    },
+  ],
+  "areaServed": [
+    { "@type": "Country", "name": "India" },
+    { "@type": "Country", "name": "United States" },
+    { "@type": "Country", "name": "United Kingdom" },
+    { "@type": "Country", "name": "United Arab Emirates" },
+    { "@type": "City", "name": "Dubai" },
+  ],
   "priceRange": "$$",
   "sameAs": [
     "https://www.instagram.com/lumenandco",
-    "https://www.linkedin.com/company/lumenandco"
+    "https://www.linkedin.com/company/lumenandco",
   ],
   "knowsAbout": [
+    "Creative digital marketing",
+    "Generative AI marketing",
     "Generative AI advertising",
+    "AI video ads",
+    "AI marketing automation",
+    "AI agents for lead follow-up",
     "Video editing",
     "Social media marketing",
     "Meta ads",
     "Google ads",
-    "SEO",
+    "Search engine optimization",
+    "Generative engine optimization",
+    "Answer engine optimization",
     "Conversion rate optimization",
-    "Med spa marketing"
-  ]
+    "Med spa marketing",
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Lumen & Co services",
+    "itemListElement": [
+      ["Gen AI ads", "/services/gen-ai-ads/"],
+      ["AI marketing agency services", "/services/ai-marketing/"],
+      ["AI marketing automation", "/services/ai-automation/"],
+      ["Video and reels editing", "/services/video-editing/"],
+      ["Social media creatives", "/services/creatives/"],
+      ["Meta and Google ads", "/services/performance-ads/"],
+      ["SEO and GEO", "/services/seo/"],
+      ["Analytics and CRO", "/services/analytics-cro/"],
+    ].map(([name, path]) => ({
+      "@type": "Offer",
+      "itemOffered": { "@type": "Service", "name": name, "url": `${SITE_URL}${path}` },
+    })),
+  },
 };
 
+/** WebSite entity, so search engines tie every page to the brand name. */
+export const WEBSITE_SCHEMA = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${SITE_URL}/#website`,
+  "url": `${SITE_URL}/`,
+  "name": "Lumen & Co",
+  "alternateName": "Lumen and Co",
+  "publisher": { "@id": `${SITE_URL}/#org` },
+  "inLanguage": "en",
+};

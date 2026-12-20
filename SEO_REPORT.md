@@ -4,7 +4,7 @@
 **Agency:** Lumen & Co (Creative, AI-Powered Digital Marketing Agency)  
 **Locations:** India (Visakhapatnam, AP) & United States (Offshore / Med Spas)  
 **Primary Brand Color:** `#EF4D23`  
-**Production Domain:** `https://www.lumenandco.com`  
+**Production Domain:** `https://www.lumenandco.in`  
 **Repository:** [https://github.com/saviatailors/lumenandco](https://github.com/saviatailors/lumenandco)  
 **Technical SEO Audit Score:** **100/100** (114/114 automated test checks passed)
 
@@ -55,7 +55,7 @@ All pages adhere to:
 Every route injects Google-compliant schema graphs:
 
 1. **Organization & ProfessionalService Schema (`#org`):**
-   - `@id`: `https://www.lumenandco.com/#org`
+   - `@id`: `https://www.lumenandco.in/#org`
    - Name: `Lumen & Co`
    - Founder: `Sahit Sai Pothala`
    - Email: `sahitsai6@gmail.com`
